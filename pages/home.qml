@@ -119,7 +119,7 @@ FocusScope {
         carousel: platformCarousel
         anchors.left: parent.left
         anchors.verticalCenter: parent.verticalCenter
-        anchors.leftMargin: 32
+        anchors.leftMargin: screen.aspectType === "16:9" ? 32 : 12
         dotSize: 10
         dotColor: "#555"
         dotActiveColor: "#fff"
